@@ -4,28 +4,28 @@
   "channel": "stable",
   "releaseStatus": "preview",
   "latest": {
-    "version": "0.0.1",
-    "versionCode": 64,
-    "tag": "mobile-v0.0.1-r1",
-    "releasedAt": "2026-12-10T14:43:47Z",
+    "version": "0.0.2",
+    "versionCode": 101,
+    "tag": "mobile-v0.0.2-r1",
+    "releasedAt": "2026-12-12T08:03:48Z",
     "artifacts": [
       {
         "path": "app-arm64-v8a-release.apk",
-        "size": 61739895,
-        "sha256": "999d6ad91e553879559652603153e5b55d40c17b00d05826b0a4d576f1b58b8d",
-        "downloadUrl": "https://github.com/JavdBviewed/JavdBviewed-release/releases/download/mobile-v0.0.1-r1/app-arm64-v8a-release.apk"
+        "size": 61741490,
+        "sha256": "9845f96b3715f576dee7cd9954f53ae474693cb2248d77a4603750c0c7f192ec",
+        "downloadUrl": "https://github.com/JavdBviewed/JavdBviewed-release/releases/download/mobile-v0.0.2-r1/app-arm64-v8a-release.apk"
       },
       {
         "path": "app-armeabi-v7a-release.apk",
-        "size": 46966973,
-        "sha256": "fdfebdaadb5ccefe217aa56216e71ad07cc2e218cb5f5f4abfe1ee0006443490",
-        "downloadUrl": "https://github.com/JavdBviewed/JavdBviewed-release/releases/download/mobile-v0.0.1-r1/app-armeabi-v7a-release.apk"
+        "size": 46968568,
+        "sha256": "33522e2f6f929af8c63ee8bd06f25a1010399e7d36355c1e0705b5476f726a60",
+        "downloadUrl": "https://github.com/JavdBviewed/JavdBviewed-release/releases/download/mobile-v0.0.2-r1/app-armeabi-v7a-release.apk"
       },
       {
         "path": "app-x86_64-release.apk",
-        "size": 69960862,
-        "sha256": "f2c7accf44cf43176cc29c0484279115e6cd658e4159bbdae2cd1a6a5a4fd923",
-        "downloadUrl": "https://github.com/JavdBviewed/JavdBviewed-release/releases/download/mobile-v0.0.1-r1/app-x86_64-release.apk"
+        "size": 69962457,
+        "sha256": "6b75da399cdadc1d53f1ddb5572b19016137a51331e89bfe8d4ca4e8ea879a72",
+        "downloadUrl": "https://github.com/JavdBviewed/JavdBviewed-release/releases/download/mobile-v0.0.2-r1/app-x86_64-release.apk"
       }
     ]
   }
