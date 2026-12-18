@@ -4,28 +4,28 @@
   "channel": "stable",
   "releaseStatus": "preview",
   "latest": {
-    "version": "0.0.2-r8",
-    "versionCode": 108,
-    "tag": "mobile-v0.0.2-r8",
-    "releasedAt": "2026-12-18T02:19:12Z",
+    "version": "0.0.2-r9",
+    "versionCode": 109,
+    "tag": "mobile-v0.0.2-r9",
+    "releasedAt": "2026-12-18T14:03:26Z",
     "artifacts": [
       {
         "path": "app-arm64-v8a-release.apk",
-        "size": 61823495,
-        "sha256": "e6298db8da2342d46ae5ca4c721353f1ececb499323a81539aedd4b9965d084f",
-        "downloadUrl": "https://github.com/JavdBviewed/JavdBviewed-release/releases/download/mobile-v0.0.2-r8/app-arm64-v8a-release.apk"
+        "size": 61818879,
+        "sha256": "4e2f76489c578595c9a2c7065fc4625182c3b341be5188aa67b904df2d698720",
+        "downloadUrl": "https://github.com/JavdBviewed/JavdBviewed-release/releases/download/mobile-v0.0.2-r9/app-arm64-v8a-release.apk"
       },
       {
         "path": "app-armeabi-v7a-release.apk",
-        "size": 47050573,
-        "sha256": "c98479d71c910ed884b2e362748d670b62a597209cd3e866d4453fefafde502f",
-        "downloadUrl": "https://github.com/JavdBviewed/JavdBviewed-release/releases/download/mobile-v0.0.2-r8/app-armeabi-v7a-release.apk"
+        "size": 47045957,
+        "sha256": "c16281ab7d0696711c5aaa1f26a538d298bf7f59a83ea7de9ef5753e6306ee16",
+        "downloadUrl": "https://github.com/JavdBviewed/JavdBviewed-release/releases/download/mobile-v0.0.2-r9/app-armeabi-v7a-release.apk"
       },
       {
         "path": "app-x86_64-release.apk",
-        "size": 70044462,
-        "sha256": "72c9f82a8dd5736bfd4bcaa9afae7278ffb9742f30191b63885662f2408818a7",
-        "downloadUrl": "https://github.com/JavdBviewed/JavdBviewed-release/releases/download/mobile-v0.0.2-r8/app-x86_64-release.apk"
+        "size": 70039846,
+        "sha256": "3cf74abce251ae4c1ca9fd34a274271afcca6f9e3d5e92f3dc99dfe111e38a62",
+        "downloadUrl": "https://github.com/JavdBviewed/JavdBviewed-release/releases/download/mobile-v0.0.2-r9/app-x86_64-release.apk"
       }
     ]
   }
