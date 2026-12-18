@@ -4,28 +4,28 @@
   "channel": "stable",
   "releaseStatus": "preview",
   "latest": {
-    "version": "0.0.2-r7",
-    "versionCode": 107,
-    "tag": "mobile-v0.0.2-r7",
-    "releasedAt": "2026-12-17T09:16:20Z",
+    "version": "0.0.2-r8",
+    "versionCode": 108,
+    "tag": "mobile-v0.0.2-r8",
+    "releasedAt": "2026-12-18T02:19:12Z",
     "artifacts": [
       {
         "path": "app-arm64-v8a-release.apk",
         "size": 61823495,
-        "sha256": "c7ef22e6240dfadc99e8f428bf9628521001d486fc8030276f9d3fc9571e351a",
-        "downloadUrl": "https://github.com/JavdBviewed/JavdBviewed-release/releases/download/mobile-v0.0.2-r7/app-arm64-v8a-release.apk"
+        "sha256": "e6298db8da2342d46ae5ca4c721353f1ececb499323a81539aedd4b9965d084f",
+        "downloadUrl": "https://github.com/JavdBviewed/JavdBviewed-release/releases/download/mobile-v0.0.2-r8/app-arm64-v8a-release.apk"
       },
       {
         "path": "app-armeabi-v7a-release.apk",
         "size": 47050573,
-        "sha256": "11f45defa8f3d443a8de133643bb28f82ef1a974b1d34832c501b66b68bd069d",
-        "downloadUrl": "https://github.com/JavdBviewed/JavdBviewed-release/releases/download/mobile-v0.0.2-r7/app-armeabi-v7a-release.apk"
+        "sha256": "c98479d71c910ed884b2e362748d670b62a597209cd3e866d4453fefafde502f",
+        "downloadUrl": "https://github.com/JavdBviewed/JavdBviewed-release/releases/download/mobile-v0.0.2-r8/app-armeabi-v7a-release.apk"
       },
       {
         "path": "app-x86_64-release.apk",
         "size": 70044462,
-        "sha256": "c98afe8cdaa788f38551e2081324863ee36354dd6c39202d0f6d8c70439a7ed8",
-        "downloadUrl": "https://github.com/JavdBviewed/JavdBviewed-release/releases/download/mobile-v0.0.2-r7/app-x86_64-release.apk"
+        "sha256": "72c9f82a8dd5736bfd4bcaa9afae7278ffb9742f30191b63885662f2408818a7",
+        "downloadUrl": "https://github.com/JavdBviewed/JavdBviewed-release/releases/download/mobile-v0.0.2-r8/app-x86_64-release.apk"
       }
     ]
   }
